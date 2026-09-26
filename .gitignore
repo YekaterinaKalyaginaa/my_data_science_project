@@ -17,6 +17,8 @@ env/
 data/raw/*.csv
 data/raw/*.xlsx
 data/processed/*.csv
+lab_01/data/raw/*.csv
+lab_01/data/processed/*.csv
 
 # ===== DVC =====
 .dvc/cache/
